@@ -1,4 +1,4 @@
-# ALMONDPROGRESS Official Fanbase
+# ALMONDPROGRESS 
 
 Bilingual fanbase website for Almond & Progress, built with React, TypeScript, Vite, and Firebase.
 
